@@ -19,13 +19,13 @@ Build a query client from small libraries that share in-flight requests, cache r
 
 Install components from shadcn-compatible registries. Edit the source in your project and review upstream changes before applying an update.
 
-[Regpick docs](https://akariworks.dev/regpick/docs/) · [Source](https://github.com/akariworks-dev/regpick) · [npm](https://www.npmjs.com/package/regpick)
+[Regpick docs](https://akariworks.dev/regpick/) · [Source](https://github.com/akariworks-dev/regpick) · [npm](https://www.npmjs.com/package/regpick)
 
 ### `03 Re` Reserve
 
 Check availability and hold capacity during checkout. Book several resources together, like a clinician and a room for the same appointment.
 
-[Reserve docs](https://akariworks.dev/reserve/docs/) · [Source](https://github.com/akariworks-dev/reserve)
+[Reserve docs](https://akariworks.dev/reserve/) · [Source](https://github.com/akariworks-dev/reserve)
 
 ---
 
