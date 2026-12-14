@@ -5,28 +5,28 @@
 
 **Small parts. Complete systems.**
 
-[Akari Works](https://akariworks.dev/) builds TypeScript libraries and tools you can use on their own or combine in larger systems.
+[AKARI Works](https://akariworks.dev/) builds independent TypeScript libraries and developer tools.
 
-## AKARI Elements
+## Core
 
-### `01 Co` Core
+[Core](https://akariworks.dev/core/) is a collection of small libraries. Install only the packages you need.
 
-Build a query client from small libraries that share in-flight requests, cache results and retry failed calls.
+**[SingleFlight](https://akariworks.dev/core/single-flight/)** shares a pending operation across callers with the same key. Try the interactive example to see what happens when one caller cancels.
 
-[Core overview](https://akariworks.dev/core/) · *In development*
+[Source](https://github.com/akariworks-dev/core) · [npm](https://www.npmjs.com/package/@akariworks/single-flight)
 
-### `02 Rp` Regpick
+## Regpick
 
 Install components from shadcn-compatible registries. Edit the source in your project and review upstream changes before applying an update.
 
-[Regpick docs](https://akariworks.dev/regpick/) · [Source](https://github.com/akariworks-dev/regpick) · [npm](https://www.npmjs.com/package/regpick)
+[Documentation](https://akariworks.dev/regpick/) · [Playground](https://akariworks.dev/regpick/playground/) · [Source](https://github.com/akariworks-dev/regpick) · [npm](https://www.npmjs.com/package/regpick)
 
-### `03 Re` Reserve
+## Reserve
 
-Check availability and hold capacity during checkout. Book several resources together, like a clinician and a room for the same appointment.
+Check availability, hold a place during checkout and book several resources together, such as a clinician and a room.
 
-[Reserve docs](https://akariworks.dev/reserve/) · [Source](https://github.com/akariworks-dev/reserve)
+[Documentation](https://akariworks.dev/reserve/) · [Playground](https://akariworks.dev/reserve/playground/) · [Source](https://github.com/akariworks-dev/reserve) · [npm](https://www.npmjs.com/package/@akariworks/reserve)
 
----
+## Working with a coding agent?
 
-*Build what others build upon.*
+[AI & Agents](https://akariworks.dev/ai/) includes Markdown guides, reusable skills and example prompts for all three tools.
